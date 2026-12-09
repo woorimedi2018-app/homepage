@@ -322,6 +322,24 @@
       padding: .58rem 1.6rem; font-weight: 600;
     }
 
+    /* 히어로 버튼 3개 크기 통일 */
+    .hero-buttons > a {
+      box-sizing: border-box;
+      width: 260px; height: 62px;
+      padding-left: 1rem; padding-right: 1rem;
+      display: inline-flex; align-items: center; justify-content: center;
+      text-align: center;
+    }
+    .hero-buttons .btn-guide { width: 260px; }
+    @media (max-width: 900px) {
+      .hero-buttons > a { width: 230px; height: 54px; }
+      .hero-buttons .btn-guide { width: 230px; }
+    }
+    @media (max-width: 420px) {
+      .hero-buttons > a,
+      .hero-buttons .btn-guide { width: 100%; }
+    }
+
     @keyframes slideUp {
       from { opacity:0; transform: translateY(24px); }
       to   { opacity:1; transform: translateY(0); }
@@ -1629,7 +1647,7 @@
       <div class="stat-label">협력 제약사</div>
     </div>
     <div class="stat-item">
-      <div class="stat-number" data-target="280">0</div>
+      <div class="stat-number" data-target="320">0</div>
       <div class="stat-label">우리메디텍 재위탁<br>신고한 대표님</div>
     </div>
     <div class="stat-item">
